@@ -124,9 +124,6 @@ You can manage the database directly from these panels:
 * **Users & Registration:** `http://localhost:8001/admin`
 * **Pilots & Cabin Crew:** `http://localhost:8002/admin`
 
-* **Superuser Credentials:**
-  * **Username:** `zeyragunden`
-  * **Password:** `zeynepazra22`
 
 ### Frontend View-Only Account:
 To test the restricted standard user view (redirects directly to Saved Rosters without edit permissions):
