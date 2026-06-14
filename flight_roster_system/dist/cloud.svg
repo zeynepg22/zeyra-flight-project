@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="rgba(0,0,0,0.10)"/>
+    </filter>
+  </defs>
+  <g filter="url(#sh)">
+    <!-- main base -->
+    <ellipse cx="242" cy="232" rx="196" ry="62" fill="white"/>
+    <!-- left dome -->
+    <ellipse cx="148" cy="186" rx="98"  ry="82" fill="white"/>
+    <!-- center dome -->
+    <ellipse cx="282" cy="162" rx="120" ry="94" fill="white"/>
+    <!-- right dome -->
+    <ellipse cx="390" cy="204" rx="82"  ry="68" fill="white"/>
+  </g>
+</svg>

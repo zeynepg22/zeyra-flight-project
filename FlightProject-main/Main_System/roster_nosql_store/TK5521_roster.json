@@ -1,0 +1,459 @@
+{
+    "flight_number": "TK5521",
+    "roster_id": 11,
+    "created_at": "2026-06-13 19:07:04",
+    "shared_flight": {
+        "is_shared": true,
+        "airline": "Turkish Airlines",
+        "flight_number": "TK1234"
+    },
+    "crew": [
+        {
+            "name": "Ryan Lopez",
+            "role": "CHEF",
+            "type": "CABIN",
+            "original_id": 19
+        },
+        {
+            "name": "Patricia Anderson",
+            "role": "CHIEF",
+            "type": "CABIN",
+            "original_id": 2
+        },
+        {
+            "name": "Öğr. John Lopez",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 12
+        },
+        {
+            "name": "Joshua Morales",
+            "role": "SENIOR",
+            "type": "PILOT",
+            "original_id": 1
+        },
+        {
+            "name": "Deborah Lee",
+            "role": "SENIOR",
+            "type": "PILOT",
+            "original_id": 19
+        }
+    ],
+    "passengers": [
+        {
+            "name": "Matthew Harris",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "James Murphy",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "Matthew Morgan",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "Susan Lewis",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "Stephanie Mitchell",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Joshua Smith",
+            "seat": "STANDBY",
+            "is_infant": false
+        },
+        {
+            "name": "Timothy Lewis",
+            "seat": "INFANT",
+            "is_infant": true
+        },
+        {
+            "name": "Susan Hernandez",
+            "seat": "INFANT",
+            "is_infant": true
+        },
+        {
+            "name": "Robert Carter",
+            "seat": "10B",
+            "is_infant": false
+        },
+        {
+            "name": "Emily Hall",
+            "seat": "10D",
+            "is_infant": false
+        },
+        {
+            "name": "Susan Gomez",
+            "seat": "11E",
+            "is_infant": false
+        },
+        {
+            "name": "Timothy Evans",
+            "seat": "11F",
+            "is_infant": false
+        },
+        {
+            "name": "Doç. Sarah Nelson",
+            "seat": "12A",
+            "is_infant": false
+        },
+        {
+            "name": "Arş. Robert Turner",
+            "seat": "12C",
+            "is_infant": false
+        },
+        {
+            "name": "Doç. Brian Richardson",
+            "seat": "12D",
+            "is_infant": false
+        },
+        {
+            "name": "Kimberly Murphy",
+            "seat": "12E",
+            "is_infant": false
+        },
+        {
+            "name": "Ashley Hill",
+            "seat": "13E",
+            "is_infant": false
+        },
+        {
+            "name": "George Moore",
+            "seat": "13F",
+            "is_infant": false
+        },
+        {
+            "name": "Nancy Jones",
+            "seat": "14A",
+            "is_infant": false
+        },
+        {
+            "name": "Anthony Green",
+            "seat": "14C",
+            "is_infant": false
+        },
+        {
+            "name": "Elizabeth Allen",
+            "seat": "14D",
+            "is_infant": false
+        },
+        {
+            "name": "George Flores",
+            "seat": "15A",
+            "is_infant": false
+        },
+        {
+            "name": "Linda Sanchez",
+            "seat": "15E",
+            "is_infant": false
+        },
+        {
+            "name": "Jessica Torres",
+            "seat": "16C",
+            "is_infant": false
+        },
+        {
+            "name": "Dr. Sarah Clark",
+            "seat": "16E",
+            "is_infant": false
+        },
+        {
+            "name": "Nancy Harris",
+            "seat": "17C",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Jason Campbell",
+            "seat": "18B",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Michelle Clark",
+            "seat": "18C",
+            "is_infant": false
+        },
+        {
+            "name": "Richard Peterson",
+            "seat": "18F",
+            "is_infant": false
+        },
+        {
+            "name": "Steven Howard",
+            "seat": "19A",
+            "is_infant": false
+        },
+        {
+            "name": "Dorothy Rogers",
+            "seat": "19C",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Jennifer Thompson",
+            "seat": "19D",
+            "is_infant": false
+        },
+        {
+            "name": "Richard Morgan",
+            "seat": "19E",
+            "is_infant": false
+        },
+        {
+            "name": "Edward Kelly",
+            "seat": "19F",
+            "is_infant": false
+        },
+        {
+            "name": "Dorothy Lopez",
+            "seat": "1A",
+            "is_infant": false
+        },
+        {
+            "name": "Dr. Donald Murphy",
+            "seat": "1C",
+            "is_infant": false
+        },
+        {
+            "name": "Yrd. Edward Ramos",
+            "seat": "1D",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Cynthia Davis",
+            "seat": "20B",
+            "is_infant": false
+        },
+        {
+            "name": "Deborah Evans",
+            "seat": "20D",
+            "is_infant": false
+        },
+        {
+            "name": "George Gutierrez",
+            "seat": "21A",
+            "is_infant": false
+        },
+        {
+            "name": "Jennifer Evans",
+            "seat": "21F",
+            "is_infant": false
+        },
+        {
+            "name": "Patricia Green",
+            "seat": "22B",
+            "is_infant": false
+        },
+        {
+            "name": "Jessica Ortiz",
+            "seat": "23A",
+            "is_infant": false
+        },
+        {
+            "name": "Melissa Thompson",
+            "seat": "23B",
+            "is_infant": false
+        },
+        {
+            "name": "Matthew Edwards",
+            "seat": "23E",
+            "is_infant": false
+        },
+        {
+            "name": "Richard Nguyen",
+            "seat": "23F",
+            "is_infant": false
+        },
+        {
+            "name": "Laura Carter",
+            "seat": "24B",
+            "is_infant": false
+        },
+        {
+            "name": "Matthew Allen",
+            "seat": "24C",
+            "is_infant": false
+        },
+        {
+            "name": "Patricia Perez",
+            "seat": "24D",
+            "is_infant": false
+        },
+        {
+            "name": "Laura Brown",
+            "seat": "24F",
+            "is_infant": false
+        },
+        {
+            "name": "Elizabeth Mitchell",
+            "seat": "25A",
+            "is_infant": false
+        },
+        {
+            "name": "Laura Reyes",
+            "seat": "25D",
+            "is_infant": false
+        },
+        {
+            "name": "Carol Parker",
+            "seat": "25E",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Brian Turner",
+            "seat": "26D",
+            "is_infant": false
+        },
+        {
+            "name": "Elizabeth Flores",
+            "seat": "26E",
+            "is_infant": false
+        },
+        {
+            "name": "Patricia Mitchell",
+            "seat": "27A",
+            "is_infant": false
+        },
+        {
+            "name": "Karen Adams",
+            "seat": "27C",
+            "is_infant": false
+        },
+        {
+            "name": "Uz. William Harris",
+            "seat": "27D",
+            "is_infant": false
+        },
+        {
+            "name": "Anthony Wilson",
+            "seat": "27E",
+            "is_infant": false
+        },
+        {
+            "name": "Anthony Martin",
+            "seat": "27F",
+            "is_infant": false
+        },
+        {
+            "name": "Doç. Jeffrey Stewart",
+            "seat": "28C",
+            "is_infant": false
+        },
+        {
+            "name": "Brian Mitchell",
+            "seat": "28D",
+            "is_infant": false
+        },
+        {
+            "name": "David Baker",
+            "seat": "29A",
+            "is_infant": false
+        },
+        {
+            "name": "Kimberly Morgan",
+            "seat": "29E",
+            "is_infant": false
+        },
+        {
+            "name": "John Bailey",
+            "seat": "29F",
+            "is_infant": false
+        },
+        {
+            "name": "Brian Lee",
+            "seat": "2A",
+            "is_infant": false
+        },
+        {
+            "name": "Andrew Gonzalez",
+            "seat": "2D",
+            "is_infant": false
+        },
+        {
+            "name": "Joshua Bailey",
+            "seat": "2F",
+            "is_infant": false
+        },
+        {
+            "name": "Daniel Sanchez",
+            "seat": "30A",
+            "is_infant": false
+        },
+        {
+            "name": "Robert Carter",
+            "seat": "30B",
+            "is_infant": false
+        },
+        {
+            "name": "Mary Smith",
+            "seat": "30C",
+            "is_infant": false
+        },
+        {
+            "name": "George Flores",
+            "seat": "3C",
+            "is_infant": false
+        },
+        {
+            "name": "Doç. Kimberly Collins",
+            "seat": "3D",
+            "is_infant": false
+        },
+        {
+            "name": "Sandra Richardson",
+            "seat": "4A",
+            "is_infant": false
+        },
+        {
+            "name": "James Nguyen",
+            "seat": "4C",
+            "is_infant": false
+        },
+        {
+            "name": "Yrd. Cynthia Kelly",
+            "seat": "4D",
+            "is_infant": false
+        },
+        {
+            "name": "Doç. Stephanie Lewis",
+            "seat": "5D",
+            "is_infant": false
+        },
+        {
+            "name": "James Murphy",
+            "seat": "5F",
+            "is_infant": false
+        },
+        {
+            "name": "Dr. Lisa Robinson",
+            "seat": "6C",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Charles Nelson",
+            "seat": "6F",
+            "is_infant": false
+        },
+        {
+            "name": "Öğr. Jason Adams",
+            "seat": "7D",
+            "is_infant": false
+        },
+        {
+            "name": "Christopher Rogers",
+            "seat": "8C",
+            "is_infant": false
+        },
+        {
+            "name": "Dr. Barbara Jackson",
+            "seat": "9F",
+            "is_infant": false
+        }
+    ]
+}

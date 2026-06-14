@@ -1,0 +1,92 @@
+version: "3.9"
+
+# SkyRoster — Local Development Stack
+# Usage: docker-compose up --build
+#
+# Services:
+#   flight-api   → http://localhost:8000
+#   main-system  → http://localhost:8001
+#   crew-api     → http://localhost:8002
+#   frontend     → http://localhost:5173
+
+services:
+
+  # ─── Service 1: Flight & Passenger API ────────────────────────────
+  flight-api:
+    build:
+      context: ./passenger_flight/flight_info_project
+      dockerfile: ../../Dockerfile.django
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py populate_db --no-input &&
+             python manage.py runserver 0.0.0.0:8000"
+    volumes:
+      - ./passenger_flight/flight_info_project:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_SETTINGS_MODULE=flight_info_project.settings
+      - DEBUG=1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/flights/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ─── Service 2: Main System (Orchestrator + Auth) ─────────────────
+  main-system:
+    build:
+      context: ./Main_System
+      dockerfile: ../Dockerfile.django
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py runserver 0.0.0.0:8001"
+    volumes:
+      - ./Main_System:/app
+    ports:
+      - "8001:8001"
+    environment:
+      - DJANGO_SETTINGS_MODULE=Main_System.settings
+      - DEBUG=1
+      - FLIGHT_API_URL=http://flight-api:8000
+      - CREW_API_URL=http://crew-api:8002
+    depends_on:
+      flight-api:
+        condition: service_healthy
+      crew-api:
+        condition: service_healthy
+
+  # ─── Service 3: Crew API ──────────────────────────────────────────
+  crew-api:
+    build:
+      context: ./pilot_cabin/flight_roster_project
+      dockerfile: ../../Dockerfile.django
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py runserver 0.0.0.0:8002"
+    volumes:
+      - ./pilot_cabin/flight_roster_project:/app
+    ports:
+      - "8002:8002"
+    environment:
+      - DJANGO_SETTINGS_MODULE=flight_roster.settings
+      - DEBUG=1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8002/api/pilots/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # ─── Service 4: React Frontend ────────────────────────────────────
+  frontend:
+    build:
+      context: ./flight_roster_system
+      dockerfile: ../Dockerfile.frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8001
+    volumes:
+      - ./flight_roster_system/src:/app/src   # hot-reload support
+    depends_on:
+      - main-system

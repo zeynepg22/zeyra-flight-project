@@ -1,0 +1,593 @@
+{
+    "flight_number": "TK8765",
+    "roster_id": 21,
+    "created_at": "2026-06-13 19:07:04",
+    "shared_flight": {
+        "is_shared": false,
+        "airline": null,
+        "flight_number": null
+    },
+    "crew": [
+        {
+            "name": "Arş. Lisa Nelson",
+            "role": "CHEF",
+            "type": "CABIN",
+            "original_id": 19
+        },
+        {
+            "name": "Dorothy Hall",
+            "role": "CHIEF",
+            "type": "CABIN",
+            "original_id": 2
+        },
+        {
+            "name": "Okt. Dorothy Richardson",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 11
+        },
+        {
+            "name": "Dr. Stephanie Lopez",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 4
+        },
+        {
+            "name": "Yrd. Matthew Cox",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 14
+        },
+        {
+            "name": "Mark Reed",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 5
+        },
+        {
+            "name": "Sharon Clark",
+            "role": "REGULAR",
+            "type": "CABIN",
+            "original_id": 10
+        },
+        {
+            "name": "Michelle Edwards",
+            "role": "SENIOR",
+            "type": "PILOT",
+            "original_id": 2
+        },
+        {
+            "name": "Christopher Kelly",
+            "role": "JUNIOR",
+            "type": "PILOT",
+            "original_id": 12
+        }
+    ],
+    "passengers": [
+        {
+            "name": "Kimberly Allen",
+            "seat": null,
+            "is_infant": false,
+            "id": 25407,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. Cynthia Baker",
+            "seat": null,
+            "is_infant": false,
+            "id": 25416,
+            "type": "economy"
+        },
+        {
+            "name": "William Gomez",
+            "seat": null,
+            "is_infant": false,
+            "id": 25424,
+            "type": "economy"
+        },
+        {
+            "name": "Jessica Lee",
+            "seat": null,
+            "is_infant": false,
+            "id": 25428,
+            "type": "economy"
+        },
+        {
+            "name": "Lisa Diaz",
+            "seat": null,
+            "is_infant": false,
+            "id": 25439,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. Amanda Robinson",
+            "seat": null,
+            "is_infant": false,
+            "id": 25450,
+            "type": "business"
+        },
+        {
+            "name": "Kimberly Murphy",
+            "seat": null,
+            "is_infant": false,
+            "id": 25452,
+            "type": "economy"
+        },
+        {
+            "name": "Michael Cox",
+            "seat": null,
+            "is_infant": true,
+            "id": 25459,
+            "type": null
+        },
+        {
+            "name": "Lisa Richardson",
+            "seat": null,
+            "is_infant": true,
+            "id": 25460,
+            "type": null
+        },
+        {
+            "name": "Dr. Barbara Moore",
+            "seat": null,
+            "is_infant": true,
+            "id": 25461,
+            "type": null
+        },
+        {
+            "name": "Carol Harris",
+            "seat": "10D",
+            "is_infant": false,
+            "id": 25457,
+            "type": "economy"
+        },
+        {
+            "name": "Kimberly Lewis",
+            "seat": "10F",
+            "is_infant": false,
+            "id": 25434,
+            "type": "economy"
+        },
+        {
+            "name": "Patricia Adams",
+            "seat": "11B",
+            "is_infant": false,
+            "id": 25431,
+            "type": "economy"
+        },
+        {
+            "name": "Robert Lewis",
+            "seat": "11F",
+            "is_infant": false,
+            "id": 25393,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. Cynthia Baker",
+            "seat": "12B",
+            "is_infant": false,
+            "id": 25448,
+            "type": "economy"
+        },
+        {
+            "name": "Emily Lee",
+            "seat": "12D",
+            "is_infant": false,
+            "id": 25451,
+            "type": "economy"
+        },
+        {
+            "name": "Doç. Michelle Allen",
+            "seat": "12F",
+            "is_infant": false,
+            "id": 25403,
+            "type": "economy"
+        },
+        {
+            "name": "Matthew White",
+            "seat": "13B",
+            "is_infant": false,
+            "id": 25388,
+            "type": "economy"
+        },
+        {
+            "name": "Okt. Charles Martinez",
+            "seat": "13C",
+            "is_infant": false,
+            "id": 25400,
+            "type": "economy"
+        },
+        {
+            "name": "Michelle Gomez",
+            "seat": "15A",
+            "is_infant": false,
+            "id": 25429,
+            "type": "economy"
+        },
+        {
+            "name": "Elizabeth Hill",
+            "seat": "15E",
+            "is_infant": false,
+            "id": 25421,
+            "type": "economy"
+        },
+        {
+            "name": "Lisa Gutierrez",
+            "seat": "16A",
+            "is_infant": false,
+            "id": 25456,
+            "type": "economy"
+        },
+        {
+            "name": "Charles Mitchell",
+            "seat": "17E",
+            "is_infant": false,
+            "id": 25453,
+            "type": "economy"
+        },
+        {
+            "name": "Yrd. Donna Smith",
+            "seat": "18D",
+            "is_infant": false,
+            "id": 25397,
+            "type": "economy"
+        },
+        {
+            "name": "Emily Turner",
+            "seat": "18F",
+            "is_infant": false,
+            "id": 25412,
+            "type": "economy"
+        },
+        {
+            "name": "Charles Phillips",
+            "seat": "19A",
+            "is_infant": false,
+            "id": 25447,
+            "type": "economy"
+        },
+        {
+            "name": "Brian Peterson",
+            "seat": "19D",
+            "is_infant": false,
+            "id": 25399,
+            "type": "economy"
+        },
+        {
+            "name": "Av. Jason Roberts",
+            "seat": "1A",
+            "is_infant": false,
+            "id": 25390,
+            "type": "business"
+        },
+        {
+            "name": "Dr. Donna Hernandez",
+            "seat": "1C",
+            "is_infant": false,
+            "id": 25391,
+            "type": "business"
+        },
+        {
+            "name": "Kimberly Martinez",
+            "seat": "1F",
+            "is_infant": false,
+            "id": 25389,
+            "type": "business"
+        },
+        {
+            "name": "Nancy Young",
+            "seat": "20A",
+            "is_infant": false,
+            "id": 25405,
+            "type": "economy"
+        },
+        {
+            "name": "Cynthia Perez",
+            "seat": "20E",
+            "is_infant": false,
+            "id": 25396,
+            "type": "economy"
+        },
+        {
+            "name": "Arş. Kevin Rogers",
+            "seat": "20F",
+            "is_infant": false,
+            "id": 25420,
+            "type": "economy"
+        },
+        {
+            "name": "Öğr. Sandra Smith",
+            "seat": "21A",
+            "is_infant": false,
+            "id": 25414,
+            "type": "economy"
+        },
+        {
+            "name": "Charles Jones",
+            "seat": "21F",
+            "is_infant": false,
+            "id": 25443,
+            "type": "economy"
+        },
+        {
+            "name": "Uz. Jason Ramos",
+            "seat": "22A",
+            "is_infant": false,
+            "id": 25395,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. Rebecca Young",
+            "seat": "22D",
+            "is_infant": false,
+            "id": 25422,
+            "type": "economy"
+        },
+        {
+            "name": "Ryan Johnson",
+            "seat": "23A",
+            "is_infant": false,
+            "id": 25458,
+            "type": "economy"
+        },
+        {
+            "name": "Çev. Susan King",
+            "seat": "23B",
+            "is_infant": false,
+            "id": 25441,
+            "type": "economy"
+        },
+        {
+            "name": "Doç. Lisa Wright",
+            "seat": "23F",
+            "is_infant": false,
+            "id": 25413,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. William Cooper",
+            "seat": "24E",
+            "is_infant": false,
+            "id": 25423,
+            "type": "economy"
+        },
+        {
+            "name": "Ryan Cox",
+            "seat": "25E",
+            "is_infant": false,
+            "id": 25408,
+            "type": "economy"
+        },
+        {
+            "name": "Linda Moore",
+            "seat": "26C",
+            "is_infant": false,
+            "id": 25444,
+            "type": "economy"
+        },
+        {
+            "name": "Carol Sanchez",
+            "seat": "28E",
+            "is_infant": false,
+            "id": 25437,
+            "type": "economy"
+        },
+        {
+            "name": "Dr. Cynthia Cook",
+            "seat": "28F",
+            "is_infant": false,
+            "id": 25442,
+            "type": "economy"
+        },
+        {
+            "name": "Donna Murphy",
+            "seat": "29B",
+            "is_infant": false,
+            "id": 25430,
+            "type": "economy"
+        },
+        {
+            "name": "Cynthia Young",
+            "seat": "2A",
+            "is_infant": false,
+            "id": 25415,
+            "type": "business"
+        },
+        {
+            "name": "Charles Perez",
+            "seat": "2C",
+            "is_infant": false,
+            "id": 25425,
+            "type": "business"
+        },
+        {
+            "name": "Margaret Lee",
+            "seat": "2D",
+            "is_infant": false,
+            "id": 25426,
+            "type": "business"
+        },
+        {
+            "name": "Dr. Andrew Ramirez",
+            "seat": "2F",
+            "is_infant": false,
+            "id": 25401,
+            "type": "business"
+        },
+        {
+            "name": "Dr. Patricia Parker",
+            "seat": "30B",
+            "is_infant": false,
+            "id": 25417,
+            "type": "economy"
+        },
+        {
+            "name": "Carol Nelson",
+            "seat": "30E",
+            "is_infant": false,
+            "id": 25449,
+            "type": "economy"
+        },
+        {
+            "name": "Patricia Wright",
+            "seat": "3A",
+            "is_infant": false,
+            "id": 25387,
+            "type": "business"
+        },
+        {
+            "name": "Ryan Kim",
+            "seat": "3F",
+            "is_infant": false,
+            "id": 25406,
+            "type": "business"
+        },
+        {
+            "name": "Dr. Carol Campbell",
+            "seat": "4A",
+            "is_infant": false,
+            "id": 25409,
+            "type": "business"
+        },
+        {
+            "name": "George White",
+            "seat": "4D",
+            "is_infant": false,
+            "id": 25433,
+            "type": "business"
+        },
+        {
+            "name": "George Rogers",
+            "seat": "4F",
+            "is_infant": false,
+            "id": 25438,
+            "type": "business"
+        },
+        {
+            "name": "Uz. Richard Taylor",
+            "seat": "5A",
+            "is_infant": false,
+            "id": 25432,
+            "type": "business"
+        },
+        {
+            "name": "Andrew Mitchell",
+            "seat": "5D",
+            "is_infant": false,
+            "id": 25394,
+            "type": "business"
+        },
+        {
+            "name": "Thomas Torres",
+            "seat": "6A",
+            "is_infant": false,
+            "id": 25410,
+            "type": "economy"
+        },
+        {
+            "name": "Uz. Richard Gutierrez",
+            "seat": "6B",
+            "is_infant": false,
+            "id": 25411,
+            "type": "economy"
+        },
+        {
+            "name": "Elizabeth Jackson",
+            "seat": "6C",
+            "is_infant": false,
+            "id": 25418,
+            "type": "economy"
+        },
+        {
+            "name": "Edward Martinez",
+            "seat": "6D",
+            "is_infant": false,
+            "id": 25419,
+            "type": "economy"
+        },
+        {
+            "name": "Ryan Roberts",
+            "seat": "6E",
+            "is_infant": false,
+            "id": 25427,
+            "type": "economy"
+        },
+        {
+            "name": "William Peterson",
+            "seat": "7A",
+            "is_infant": false,
+            "id": 25435,
+            "type": "economy"
+        },
+        {
+            "name": "Doç. Michelle Harris",
+            "seat": "7B",
+            "is_infant": false,
+            "id": 25436,
+            "type": "economy"
+        },
+        {
+            "name": "Yrd. Brian Nguyen",
+            "seat": "7C",
+            "is_infant": false,
+            "id": 25445,
+            "type": "economy"
+        },
+        {
+            "name": "Margaret Reyes",
+            "seat": "7D",
+            "is_infant": false,
+            "id": 25446,
+            "type": "economy"
+        },
+        {
+            "name": "Betty Sanchez",
+            "seat": "7E",
+            "is_infant": false,
+            "id": 25392,
+            "type": "economy"
+        },
+        {
+            "name": "Sharon Hill",
+            "seat": "7F",
+            "is_infant": false,
+            "id": 25454,
+            "type": "economy"
+        },
+        {
+            "name": "Betty Reed",
+            "seat": "8E",
+            "is_infant": false,
+            "id": 25440,
+            "type": "economy"
+        },
+        {
+            "name": "Kenneth Smith",
+            "seat": "8F",
+            "is_infant": false,
+            "id": 25398,
+            "type": "economy"
+        },
+        {
+            "name": "Linda Williams",
+            "seat": "9A",
+            "is_infant": false,
+            "id": 25402,
+            "type": "economy"
+        },
+        {
+            "name": "John Martin",
+            "seat": "9B",
+            "is_infant": false,
+            "id": 25455,
+            "type": "economy"
+        },
+        {
+            "name": "Timothy Howard",
+            "seat": "9F",
+            "is_infant": false,
+            "id": 25404,
+            "type": "economy"
+        }
+    ]
+}

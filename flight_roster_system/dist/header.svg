@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 65" width="720" height="65">
+  <defs>
+    <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7a0000"/>
+      <stop offset="52%"  stop-color="#a83030" stop-opacity="0.92"/>
+      <stop offset="80%"  stop-color="#cc7070" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff"  stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="65" fill="url(#hg)"/>
+
+  <!-- decorative swoosh arc -->
+  <path d="M 10,55 Q 44,20 86,43" stroke="rgba(255,255,255,0.30)" stroke-width="1.5" fill="none"/>
+
+  <!-- Ascending side-view airplane (matches Zeyra logo style) -->
+  <!-- Centred around (35,32), ascending ~18° to the right -->
+  <g transform="translate(35,33) rotate(-18) scale(0.36)">
+    <!-- Fuselage -->
+    <path d="M -65,0 C -65,-11 -22,-16 28,-16 C 80,-16 115,-9 124,0
+             C 115,9 80,16 28,16 C -22,16 -65,11 -65,0 Z"
+          fill="white" opacity="0.96"/>
+    <!-- Nose -->
+    <path d="M 124,-7 C 140,-2 145,0 140,4 L 124,7 Z" fill="white" opacity="0.94"/>
+    <!-- Cockpit (dark red) -->
+    <path d="M 107,-9 C 116,-9 124,-5 123,0 C 122,5 114,9 107,9 L 98,-8 Z"
+          fill="#cc0022" opacity="0.88"/>
+    <!-- Fuselage top highlight -->
+    <path d="M -63,-3 C -44,-12 -8,-15 28,-15 C 68,-15 108,-10 122,-5
+             L 107,-10 C 88,-14 56,-15 28,-15 C -10,-15 -52,-13 -65,-6 Z"
+          fill="rgba(255,255,255,0.30)"/>
+    <!-- Main wing -->
+    <path d="M 12,-16 C -8,-30 -52,-68 -82,-96 L -73,-102 C -43,-75 0,-37 18,-16 Z"
+          fill="white" opacity="0.92"/>
+    <!-- Wing underside shading -->
+    <path d="M 18,-16 C 2,-24 -38,-60 -68,-86 L -73,-82 C -44,-56 -4,-24 12,-16 Z"
+          fill="rgba(190,190,210,0.40)"/>
+    <!-- Engine nacelle -->
+    <ellipse cx="-30" cy="-56" rx="9"   ry="20" fill="#d8d8d8" opacity="0.85"/>
+    <ellipse cx="-30" cy="-71" rx="7.5" ry="5"  fill="#b8b8b8" opacity="0.85"/>
+    <!-- Horizontal tails -->
+    <path d="M -48,-4 C -62,-14 -80,-28 -87,-35 L -80,-40 C -73,-33 -56,-18 -44,-4 Z"
+          fill="white" opacity="0.90"/>
+    <path d="M -48,4  C -62,14  -80,28  -87,35  L -80,40 C -73,33 -56,18 -44,4 Z"
+          fill="white" opacity="0.90"/>
+    <!-- Vertical tail fin (red) -->
+    <path d="M -46,-6 C -54,-21 -65,-40 -70,-52 L -62,-49 C -57,-37 -47,-19 -41,-6 Z"
+          fill="#cc0022" opacity="0.85"/>
+  </g>
+
+  <!-- brand name -->
+  <text x="75" y="34"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="21" font-weight="700"
+        fill="white" letter-spacing="0.5">Zeyra</text>
+
+  <!-- tagline -->
+  <text x="77" y="50"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="11" fill="rgba(255,255,255,0.78)"
+        letter-spacing="0.3">Uçuş Yönetim Sistemi</text>
+</svg>
